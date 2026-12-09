@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+    <h1>Movies list</h1>
+    {% for i in movies %}
+    <a href="{% url 'md' i.id %}"><h3>{{i.moviename}}</h3></a>
+    <br>
+    {% endfor %}
+    <a href="{% url 'add_movie' %}"> <button>Add Movie</button></a>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+<h1>Movie Name: {{details.moviename}}</h1>
+    <br>
+    <h2>Hero name : {{details.heroname}}</h2>
+
+    <br>
+    <h2>Director : {{details.directorname}}</h2>
+    <br>
+    <span>Collections:{{details.collection}}</span>
+    <br>
+    <span>Release date: {{details.releasedate}}</span>
+
+<br>
+<a href="{% url 'edit' details.id %}" >
+    <button>Edit</button>
+</a>
+
+<a href="{% url 'delete' details.id %}" >
+    <button>delete</button>
+</a>
+
+
+{% endblock %}
